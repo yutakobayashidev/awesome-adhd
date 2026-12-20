@@ -2773,3 +2773,8 @@
 - Updated: `entities/i-have-adhd.md`（Reddit由来・信頼度 low と明示）、`index.md`（更新日）
 - State: `.automation/reddit-watch/state.json` に36件すべてのレビュー済みID、成功時刻、サブレディット別 reviewed/accepted/skipped 集計を記録。
 - Source: https://www.reddit.com/r/ADHD_Programmers/comments/1wzq3pf/dyslexia_agentic_engineering_tips_for_reading/
+
+## [2026-12-20] ingest | SayLater
+
+- Created `raw/articles/saylater-app-store-jp-2026.md` and `entities/saylater.md` from the developer’s Japanese App Store listing.
+- Updated `index.md` and the Tools section in `README.md`. The example illustrates a reminder setting. No clinical outcomes were evaluated.

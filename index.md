@@ -6,13 +6,14 @@ title: Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-10-07 | Total pages: 52
+> Last updated: 2026-12-20 | Total pages: 53
 
 ## Entities
 
 - [[focusmate|Focusmate]] — 予約したビデオ共同作業枠で、相手の存在・開始宣言・終了確認を使って着手と注意維持を支える仮想ボディダブリングサービス。
 - [[i-have-adhd]] — コーディング用エージェントの返答を、SessionStartで再適用できる次の行動・番号つき手順・現在地・短いリストへ寄せるADHD向け出力設計 skill/plugin。
 - [[nice-ng87]] — 英国NICEによるADHDの認識・診断・管理指針。医療判断の代替ではなく、支援の層を整理する基準として扱う。
+- [[saylater|SayLater]] — 出発時刻などにまず振動し、確認がなければ1分後に音で知らせる設定ができるiPhone用リマインダー。
 - [[screenpipe]] — 画面・音声・アプリ上の出来事をローカルに記録し、検索可能な作業記憶や会議後自動メモへつなげる道具。
 - [[tiimo|Tiimo]] — ADHDや自閉スペクトラム症の人向けに、視覚的な予定表、集中タイマー、AIタスク分解、ウィジェットなどで実行機能を支える計画アプリ。
 
