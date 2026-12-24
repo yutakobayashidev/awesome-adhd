@@ -6,7 +6,7 @@ title: Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-10-07 | Total pages: 52
+> Last updated: 2026-12-24 | Total pages: 53
 
 ## Entities
 
@@ -15,6 +15,7 @@ title: Wiki Index
 - [[nice-ng87]] — 英国NICEによるADHDの認識・診断・管理指針。医療判断の代替ではなく、支援の層を整理する基準として扱う。
 - [[screenpipe]] — 画面・音声・アプリ上の出来事をローカルに記録し、検索可能な作業記憶や会議後自動メモへつなげる道具。
 - [[tiimo|Tiimo]] — ADHDや自閉スペクトラム症の人向けに、視覚的な予定表、集中タイマー、AIタスク分解、ウィジェットなどで実行機能を支える計画アプリ。
+- [[typeback|Typeback]] — チャットの返信案を本人の口調で3つ出し、編集してから本人が送信する iPhone 向け AI 返信キーボード。返信の書き出しで止まる場面の補助（製品説明ベース、信頼度 low）。
 
 ## Concepts
 

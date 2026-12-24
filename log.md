@@ -2773,3 +2773,10 @@
 - Updated: `entities/i-have-adhd.md`（Reddit由来・信頼度 low と明示）、`index.md`（更新日）
 - State: `.automation/reddit-watch/state.json` に36件すべてのレビュー済みID、成功時刻、サブレディット別 reviewed/accepted/skipped 集計を記録。
 - Source: https://www.reddit.com/r/ADHD_Programmers/comments/1wzq3pf/dyslexia_agentic_engineering_tips_for_reading/
+
+## [2026-12-24] create | Typeback
+
+- Created raw: `raw/articles/typeback-homepage-2026.md`（公式ページ本文の要約、source URL・取得日・sha256 付き）
+- Created: `entities/typeback.md`（[[task-initiation]]・[[relationships]]・[[assistive-technology]] にリンク、信頼度 low）
+- Updated: `index.md`（Entities に1行追加）
+- Note: 開発者による製品説明であり、ADHD への効果の根拠ではない。提出者は開発者本人。
