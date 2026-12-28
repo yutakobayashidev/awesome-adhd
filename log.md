@@ -2773,3 +2773,11 @@
 - Updated: `entities/i-have-adhd.md`（Reddit由来・信頼度 low と明示）、`index.md`（更新日）
 - State: `.automation/reddit-watch/state.json` に36件すべてのレビュー済みID、成功時刻、サブレディット別 reviewed/accepted/skipped 集計を記録。
 - Source: https://www.reddit.com/r/ADHD_Programmers/comments/1wzq3pf/dyslexia_agentic_engineering_tips_for_reading/
+
+## [2026-12-28] ingest | PurposeGate 公式ページ
+
+- Created raw: `raw/articles/purposegate-homepage-2026.md`
+- Created: `entities/purposegate.md`（開発者本人による追加。信頼度 low と明示）
+- Navigation: `index.md` の Entities に追加。
+- Note: 製品説明であり、ADHDへの効果を示す資料ではない。
+- Source: https://purposegate.com/
